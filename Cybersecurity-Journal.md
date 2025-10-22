@@ -4,7 +4,7 @@
 
 * tyler
 
-* [Hello](google.com)
+* [Hello](https://docs.google.com/document/d/1vItnSAISUOGJKOYnmcXA-Y7yjYfdMT-sG_qcJr4YAaI/edit?tab=t.trj33hg6gixk)
 
 * [[new page]]
 
