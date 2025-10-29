@@ -7,6 +7,6 @@
 
 * [Intern Labs](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Intern-Labs)
 
-* [Overthewire Games](https://docs.google.com/document/d/1ao5qSvsBipJNgLbN2g1MKy97ozd7NFoYOQ1GPeoAk3U/edit?tab=t.0)
+* [Overthewire Games](https://docs.google.com/document/d/1ao5qSvsBipJNgLbN2g1MKy97ozd7NFoYOQ1GPeoAk3U/edit?usp=sharing)
 
 * [Networking protocols](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Networking-protocols)
