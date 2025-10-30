@@ -1,4 +1,4 @@
-## Commands in command prompt
+### Helpful Networking Commands for troubleshooting
 
 ### `arp -a`
 
