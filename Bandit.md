@@ -1,4 +1,4 @@
-## <a href="https://overthewire.org/wargames/bandit/" style="color: black; text-decoration: underline;text-decoration-style: dotted;">Bandit Games</a>
+## _<a href="https://overthewire.org/wargames/bandit/" style="color: black; text-decoration: underline;text-decoration-style: dotted;">Bandit Games</a>_
 * [[Bandit: Level 0]]
 * [[Bandit: Level 1]]
 * [[Bandit: Level 2]]
