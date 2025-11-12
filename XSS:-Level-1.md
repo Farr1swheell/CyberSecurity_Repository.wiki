@@ -22,6 +22,7 @@ Test out the URL takes Query requests:
 For instance adding to the end of the URL: `query=<h1>Hello</h1>`
 
 This results in:
+
 <img width="698" height="328" alt="image" src="https://github.com/user-attachments/assets/3d704224-c80c-4876-9f7b-2f5caf20e7e0" >
 
 
