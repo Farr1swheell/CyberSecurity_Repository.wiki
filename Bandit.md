@@ -1,4 +1,4 @@
-## Bandit Games
+## [Bandit Games](https://overthewire.org/wargames/bandit/)
 * [[Bandit: Level 0]]
 * [[Bandit: Level 1]]
 * [[Bandit: Level 2]]
