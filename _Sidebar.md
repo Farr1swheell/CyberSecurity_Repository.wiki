@@ -9,6 +9,8 @@
 
 * [Overthewire Games](https://docs.google.com/document/d/1ao5qSvsBipJNgLbN2g1MKy97ozd7NFoYOQ1GPeoAk3U/edit?usp=sharing)
 
+* [XSS Scripting](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/XSS-Scripting)
+
 #### Useful Commands
 
 * [Network](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Networking-Commands)
