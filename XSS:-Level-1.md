@@ -1,5 +1,5 @@
 
-## XSS Game: Level 1
+# XSS Game: Level 1
 
 The first level demonstrates how scripts can be inserted into the URL of a website to acquire unauthorized access. 
 
@@ -7,7 +7,7 @@ This is what level one looks like:
 
 <img width="600" height="740" alt="image" src="https://github.com/user-attachments/assets/102d051e-c1ca-49da-83f2-8db7963e4616" />
 
-### First Step
+## First Step
 
 Clicking into target code (toggle)
 
