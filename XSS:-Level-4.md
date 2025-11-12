@@ -2,7 +2,7 @@
 
 Mission Objective: Inject a script to pop up an alert() in the context of the application.
 
-This is what level two looks like:
+This is what level four looks like:
 
 <img width="700" height="354" alt="image" src="https://github.com/user-attachments/assets/3aee7b68-d137-415c-aad2-e110a5b06ab0" />
 
