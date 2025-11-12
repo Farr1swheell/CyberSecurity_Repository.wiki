@@ -1,4 +1,4 @@
-XSS Game: Found [here](https://xss-game.appspot.com/)
+XSS Game: Found: $~$ [here](https://xss-game.appspot.com/)
 
 * [[XSS: Level 1]]
 * [[XSS: Level 2]]
