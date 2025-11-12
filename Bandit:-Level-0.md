@@ -11,7 +11,7 @@ Log into bandit 1 with `ssh -p 2220 bandit0@bandit.labs.overthewire.org` and use
 ### Step 2
 
 `ls` 
-`cat readme`
+<br> `cat readme`
 
 <img width="835" height="229" alt="image" src="https://github.com/user-attachments/assets/524c148a-288a-4851-a0c1-3aa5a62b5796" />
 
