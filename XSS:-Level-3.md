@@ -3,7 +3,7 @@
 Mission Objective: Inject a script to pop up a JavaScript alert() in the app.
 * Now time to see how to get this to work for an app that hides its code more thoroughly.
 
-This is what level two looks like:
+This is what level three looks like:
 
 <img width="707" height="360" alt="image" src="https://github.com/user-attachments/assets/2a98cf2b-ba44-49a4-8d9d-84f307bd2e37" />
 
