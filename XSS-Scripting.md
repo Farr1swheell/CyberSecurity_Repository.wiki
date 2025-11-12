@@ -1,8 +1,8 @@
 XSS Game: 
 
-* [[Level 1]]
-* [[Level 2]]
-* [[Level 3]]
-* [[Level 4]]
-* [[Level 5]]
-* [[Level 6]]
+* [[XSS: Level 1]]
+* [[XSS: Level 2]]
+* [[XSS: Level 3]]
+* [[XSS: Level 4]]
+* [[XSS: Level 5]]
+* [[XSS: Level 6]]
