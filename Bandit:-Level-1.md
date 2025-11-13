@@ -14,7 +14,7 @@ First lets see the files in this directory.
 
 ### Step 2
 
-Looks like there is one file named "-". Lets try and open this file with `cat`.
+Looks like there is only one file named "-". Lets try and open this file with `cat`.
 - However, since it has a special character the file name needs to be prefaced with `./`
 
 <img width="321" height="39" alt="image" src="https://github.com/user-attachments/assets/7c065984-c8ff-41fe-8209-9409ec6db679" />
