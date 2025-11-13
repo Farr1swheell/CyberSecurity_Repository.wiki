@@ -19,4 +19,4 @@ Looks like there is one file named "-". Lets try and open this file with `cat`.
 
 <img width="321" height="39" alt="image" src="https://github.com/user-attachments/assets/7c065984-c8ff-41fe-8209-9409ec6db679" />
 
-Pretty Simple!
+Password is: 263JGJPfgU6LtdEvgfWU1XP5yac29mFx
