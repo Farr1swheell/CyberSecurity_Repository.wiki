@@ -11,6 +11,8 @@
 
 * [XSS Scripting](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/XSS-Scripting)
 
+* [Bandit](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Bandit)
+
 #### Useful Commands
 
 * [Network](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Networking-Commands)
