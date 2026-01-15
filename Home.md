@@ -13,6 +13,7 @@
 * [[XSS Scripting]]
 
 ## Classwork
+* [[SYS-255 System Admin & Network Services]]
 
 ## Useful Commands
 
