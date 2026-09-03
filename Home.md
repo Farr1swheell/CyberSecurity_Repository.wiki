@@ -14,6 +14,7 @@
 
 ## Classwork
 * [[SYS-255 System Admin & Network Services]]
+* [[NET-330 Network Design]]
 
 ## Useful Commands
 
