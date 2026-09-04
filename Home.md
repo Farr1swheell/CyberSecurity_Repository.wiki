@@ -14,7 +14,7 @@
 
 ## Classwork
 * [[SYS-255 System Admin & Network Services]]
-* [NET-330 Network Design](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/NET-330-Network-Design)
+* [NET-330 Network Design](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/NET%E2%80%90330-Network-Design)
 
 ## Useful Commands
 
