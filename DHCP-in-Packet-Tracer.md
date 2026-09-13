@@ -20,5 +20,5 @@ Commands (Ex. vlan 100):
 * `no shutdown`
 * `exit`
  
-###Any issues you encountered
+### Any issues you encountered
 I did not run into any big issues whilst configuring DHCP, but I did find it annoying and tedious to turn on DHCP one-by-one for each workstation. I plan to learn how that can be easily automated.
