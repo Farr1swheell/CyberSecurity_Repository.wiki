@@ -3,3 +3,4 @@
 * [Lab 4-1 Small Enterprise Lab-Simulation](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Lab-4%E2%80%901-Small-Enterprise-Lab-Simulation)
 * [Lab 5-1: Network in PT](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Lab-5%E2%80%901:-Network-in-PT)
 * [Lab 6-1 Static NAT](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Lab-6%E2%80%901-Static-NAT)
+* [Lab 6-2 NAT Configuration - PAT](https://github.com/Farr1swheell/CyberSecurity_Repository/wiki/Lab-6%E2%80%902-NAT-Configuration-%E2%80%90-PAT)
