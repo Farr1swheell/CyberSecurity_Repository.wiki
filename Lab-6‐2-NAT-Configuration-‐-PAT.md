@@ -19,7 +19,7 @@
 **Simulation**
 * This mode is the stopwatch in the bottom-left corner of Packet Tracer and allows a user to slow down traffic, inspect packet, and see the particular path a packet went. This can also be accessed with Shift + L.
 * There are multiple different controls in Simulation mode; Auto Capture / Play, Capture / Forward / and Play speed slider. These run the simulation, move the simulation one stop at a time, and increase the pace of the packet respectively. 
-* Finally, this can also be used to view the PDU window which lets a user inspect all OSI model layers and encapsulation details.\
+* Finally, this can also be used to view the PDU window which lets a user inspect all OSI model layers and encapsulation details.
 
 **Protocol Filters**
 * These filters can help clear background noise by removing unwanted protocols such as STP, CDP, or DTOP so the application isn't so overwhelming.
